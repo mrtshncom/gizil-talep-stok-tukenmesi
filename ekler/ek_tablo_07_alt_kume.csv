@@ -1,0 +1,12 @@
+﻿Nitelik,Tam pencereli küme,Tam pencereli kümeye girmeyen gözlemler
+Gözlem,30 325,28 803
+Bayraklı gün oranı,"%9,0","%12,4"
+Gözlem başına referans gün,"99,7","78,7"
+Gözlem başına satış (birim),"1,53","1,51"
+Gözlem başına referans talep (birim),"1,70","1,76"
+Kayıp talep payı,"%10,0","%13,7"
+M0 GY,"−%10,0","−%13,7"
+M1 GY,"−%1,0","−%4,8"
+M6 GY,"%2,3","%0,0"
+M8 GY,"%0,4","−%2,1"
+M8L GY,"−%5,4","−%9,6"

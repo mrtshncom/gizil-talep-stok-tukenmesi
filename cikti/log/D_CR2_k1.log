@@ -1,0 +1,4 @@
+M8 sure 804.4 phi 20.815 tur 268 basari True gnorm 0.00117 a 0.0 kopya False
+M8D sure 1548.9 phi 20.8959 tur 444 basari True gnorm 0.00221 a 0.0 kopya False
+M8S sure 335.4 phi 50.0 tur 293 basari True gnorm 0.00016 a 0.0 kopya False
+D_CR2 1 seri 21118 tam 10765 deg 12219 sansur 0.4722 kayip_pay 0.0 sure 2720.2 {'M0': (0.0, 0.0), 'M1': (0.3109, 0.3109), 'M2': (0.6755, 0.6755), 'M3': (59.5719, 59.5719), 'M4': (1.2685, 1.2685), 'M5': (0.544, 0.544), 'M8': (2.0832, 2.0832), 'M8D': (2.2541, 2.2541), 'M8S': (0.0, 0.0)}

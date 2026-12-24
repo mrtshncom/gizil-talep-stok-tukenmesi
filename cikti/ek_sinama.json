@@ -1,0 +1,96 @@
+{
+ "talep_degisimi": [
+  {
+   "baslangic": 0,
+   "n_evren": 39824,
+   "n_secilen": 15280,
+   "takvim": -0.4385911216056634,
+   "secilen": -0.6370466348026036,
+   "secim": -0.3534955018248642,
+   "secilmeyen_test_birim": 1360.0,
+   "secilen_test_birim": 1942.0,
+   "tek_birim_payi": 0.6918193717277487,
+   "egitim_gunluk": 0.00763326772142024,
+   "test_gunluk": 0.0042853842699662305
+  },
+  {
+   "baslangic": 1,
+   "n_evren": 39121,
+   "n_secilen": 14702,
+   "takvim": -0.2967818102205986,
+   "secilen": -0.5719612291713724,
+   "secim": -0.3913144212567897,
+   "secilmeyen_test_birim": 1563.0,
+   "secilen_test_birim": 2117.0,
+   "tek_birim_payi": 0.6944633383213168,
+   "egitim_gunluk": 0.007198001981681476,
+   "test_gunluk": 0.005061765923586591
+  },
+  {
+   "baslangic": 2,
+   "n_evren": 40332,
+   "n_secilen": 14695,
+   "takvim": 0.3162355928587668,
+   "secilen": -0.2063988670527077,
+   "secim": -0.39706756354791395,
+   "secilmeyen_test_birim": 2933.0,
+   "secilen_test_birim": 3474.0,
+   "tek_birim_payi": 0.7024157876828854,
+   "egitim_gunluk": 0.00717174249785982,
+   "test_gunluk": 0.009439702738500933
+  },
+  {
+   "baslangic": 3,
+   "n_evren": 37452,
+   "n_secilen": 14451,
+   "takvim": -0.0025262187028750605,
+   "secilen": -0.3580996826104461,
+   "secim": -0.35647399518128664,
+   "secilmeyen_test_birim": 1824.0,
+   "secilen_test_birim": 2761.0,
+   "tek_birim_payi": 0.6969759878209121,
+   "egitim_gunluk": 0.007789244017474001,
+   "test_gunluk": 0.007769566683555801
+  }
+ ],
+ "stoksuz_donem": {
+  "kapanan": 11307,
+  "suren": 41372,
+  "suren_pay": 0.7853603902883503,
+  "kapanan_medyan": 20.0,
+  "kapanan_ort": 38.12169452551517
+ },
+ "siki_bilinen": {
+  "bilinen_gun": 8519255,
+  "siki_gun": 8408461,
+  "gun_pay": 0.9869948722042009,
+  "bilinen_birim": 77342.0,
+  "siki_birim": 64854.0,
+  "birim_pay": 0.83853533655711,
+  "girisli_gun": 26783,
+  "iadeli_gun": 7035,
+  "onceki_gun_yok": 70722
+ },
+ "magaza_satissiz": {
+  "magaza_gun": 13120,
+  "satissiz": 472,
+  "pay": 0.03597560975609756,
+  "yogun_gun": [
+   "2025-11-27",
+   "2025-12-25",
+   "2026-01-25"
+  ],
+  "yogun_gun_magaza": [
+   40,
+   40,
+   30
+  ],
+  "yogun_pay": 0.2330508474576271,
+  "referans_gun": 296851,
+  "referans_pay": 0.03484471353422336
+ },
+ "fiyat_tasinan": {
+  "etkin": 337938,
+  "referans": 0
+ }
+}

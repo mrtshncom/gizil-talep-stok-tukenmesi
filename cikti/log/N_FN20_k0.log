@@ -1,0 +1,10 @@
+M8 sure 415.6 phi 2.77 tur 353 basari True gnorm 0.00021 a 0.0 kopya False
+M8R sure 415.6 phi 2.77 tur 353 basari True gnorm 0.00021 a (0.0, 0.0) kopya True
+M1 dagilim suresi 0.2
+M2 dagilim suresi 0.2
+M3 dagilim suresi 0.2
+M4 dagilim suresi 0.2
+M5 dagilim suresi 0.2
+M8 dagilim suresi 24.9
+M8R dagilim suresi 25.8
+N_FN20 0 seri 15280 tam 8857 deg 11044 sansur 0.0824 kayip_pay 0.1082 sure 519.4 {'M1': (-0.0413, 0.1115), 'M2': (0.0068, 0.1376), 'M3': (0.048, 0.1601), 'M4': (0.0461, 0.1584), 'M5': (-0.0124, 0.1554), 'M8': (-0.0374, 0.1036), 'M8R': (-0.0374, 0.1036)}

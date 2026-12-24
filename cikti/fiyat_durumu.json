@@ -1,0 +1,58 @@
+{
+ "satis_turu_promosyon": {
+  "seri_gun": 20698,
+  "stok_durumu_tam_fiyat": 20260,
+  "stok_durumu_promosyon": 13,
+  "stok_durumu_indirim_1": 157,
+  "stok_durumu_indirim_2": 268,
+  "stok_durumu_tasfiye": 0
+ },
+ "satis_turu_indirim_1": {
+  "seri_gun": 4081,
+  "stok_durumu_tam_fiyat": 17,
+  "stok_durumu_promosyon": 0,
+  "stok_durumu_indirim_1": 4035,
+  "stok_durumu_indirim_2": 2,
+  "stok_durumu_tasfiye": 27
+ },
+ "satis_turu_indirim_2": {
+  "seri_gun": 2309,
+  "stok_durumu_tam_fiyat": 7,
+  "stok_durumu_promosyon": 0,
+  "stok_durumu_indirim_1": 45,
+  "stok_durumu_indirim_2": 2250,
+  "stok_durumu_tasfiye": 7
+ },
+ "satis_turu_tasfiye": {
+  "seri_gun": 1327,
+  "stok_durumu_tam_fiyat": 0,
+  "stok_durumu_promosyon": 0,
+  "stok_durumu_indirim_1": 87,
+  "stok_durumu_indirim_2": 38,
+  "stok_durumu_tasfiye": 1202
+ },
+ "satis_turu_tam_fiyat": {
+  "seri_gun": 85380,
+  "stok_durumu_tam_fiyat": 85366,
+  "stok_durumu_promosyon": 3,
+  "stok_durumu_indirim_1": 4,
+  "stok_durumu_indirim_2": 4,
+  "stok_durumu_tasfiye": 3
+ },
+ "etkin_gun": 9704922,
+ "etkin_gun_durum": {
+  "tam_fiyat": 9033040,
+  "promosyon": 479,
+  "indirim_1": 427839,
+  "indirim_2": 200695,
+  "tasfiye": 42869
+ },
+ "ortuk_sifir_gun": 337938,
+ "ortuk_sifir_tasinan_durum": {
+  "tam_fiyat": 320836,
+  "promosyon": 7,
+  "indirim_1": 10214,
+  "indirim_2": 5640,
+  "tasfiye": 1241
+ }
+}

@@ -1,0 +1,19 @@
+M8 sure 232.5 phi 15.19 tur 421 basari True gnorm 0.000723 a 0.0 kopya False
+M8S sure 149.6 phi 1.966 tur 336 basari True gnorm 0.000417 a 0.0 kopya False
+M8L sure 177.8 phi 17.3581 tur 417 basari True gnorm 7.02e-05 a 0.0 kopya False
+TB sure 169.6 phi 3.108 tur 341 basari True gnorm 0.00014 a 0.0 kopya False
+TK sure 50.1 phi 0.7129 tur 251 basari True gnorm 4.93e-05 a 0.0 kopya False
+M0 dagilim suresi 0.1
+M1 dagilim suresi 0.1
+M2 dagilim suresi 0.1
+M3 dagilim suresi 0.1
+M4 dagilim suresi 0.1
+M5 dagilim suresi 0.1
+M6 dagilim suresi 0.1
+M7 dagilim suresi 0.1
+M8 dagilim suresi 24.6
+M8S dagilim suresi 19.3
+M8L dagilim suresi 19.1
+TB dagilim suresi 16.9
+TK dagilim suresi 14.8
+S_orta 0 seri 10091 tam 6518 deg 8154 sansur 0.0966 kayip_pay 0.1041 sure 882.2 {'M0': (-0.1041, 0.1041), 'M1': (-0.0272, 0.1124), 'M2': (0.0424, 0.1451), 'M3': (0.6588, 0.7324), 'M4': (0.159, 0.2342), 'M5': (-0.0165, 0.1289), 'M6': (-0.0136, 0.1193), 'M7': (-0.1041, 0.1041), 'M8': (-0.0005, 0.106), 'M8S': (-0.1041, 0.1041), 'M8L': (-0.0685, 0.0927), 'TB': (-0.0022, 0.0744), 'TK': (-0.1041, 0.1041)}

@@ -1,0 +1,20 @@
+﻿Kod,Model,Sansür bilgisi,Havuzlama
+M0,Satışı talep sayan,Kullanılmaz,Yok
+M1,Silme,Sansürlü gün silinir,Yok
+M2,Kayan profil ataması,Koşullu atama,Yok
+M3,Seri içi sansürlü Poisson,Seri içi olabilirlik,Yok
+M4,Seri içi çarpım limit (Kaplan-Meier),Çarpım limit tahmini,Yok
+M5,Sansürlü üstel düzeltme,Koşullu güncelleme,Ortak düzeltme katsayısı
+M6,Düzenlileştirilmiş seri içi sansürlü Poisson,Seri içi olabilirlik ve gama önseli,Önselin iki parametresi
+M7,Talep olasılığını güncelleyen aralıklı talep yöntemi,Kullanılmaz,Yok
+M8,Havuzlu sansürlü ampirik Bayes,Havuzlu olabilirlik,"Mağaza, alt kategori, ortak değişken, seri çarpanı"
+M8S,"M8, sansürü yok sayan",Kullanılmaz,M8 ile aynı
+M8L,"M8, bayraklı günleri silen",Bayraklı gün silinir,M8 ile aynı
+M8H,"M8, hiyerarşisiz",Havuzlu olabilirlik,"Gün, fiyat durumu, ürün yaşı, seri çarpanı"
+M8K,"M8, hiyerarşisiz ve ortak değişkensiz",Havuzlu olabilirlik,Seri çarpanı
+M8Z,"M8, sıfır şişkin",Havuzlu olabilirlik,M8 ve bölüm başına sıfır olasılığı
+M8D,"M8, haftalık düzey",Havuzlu olabilirlik,M8 ve hafta etkileri
+M8R,"M8, denetimli etiket hatası",Denetimden alınan hata payları,M8 ile aynı
+TB,Tam bilgili eğitim kıyası,Referans eğitim talebi,M8 ile aynı
+TB0,Havuzsuz tam bilgili kıyas,Referans eğitim talebi,Yok
+TK,Test kıyası,Referans test talebi,M8 ile aynı
