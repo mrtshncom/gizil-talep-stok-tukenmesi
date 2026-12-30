@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Bu depoyu kullanırken lütfen aşağıdaki makaleye atıf yapınız."
+type: software
+title: "Stok tükenmesinin gizlediği perakende talebinin tahmini: yeniden üretim paketi"
+authors:
+  - family-names: "Şahin"
+    given-names: "M."
+repository-code: "https://github.com/mrtshncom/gizil-talep-stok-tukenmesi"
+preferred-citation:
+  type: article
+  title: "Stok tükenmesinin gizlediği perakende talebinin günlük satış ve stok kayıtlarından tahmini"
+  authors:
+    - family-names: "Şahin"
+      given-names: "M."
+  journal: "Journal of Investigations on Engineering & Technology"
+  year: 2026
+  volume: 9
+  issue: 1
+  start: 52
+  end: 89
+  doi: "10.5281/zenodo.25766210"
