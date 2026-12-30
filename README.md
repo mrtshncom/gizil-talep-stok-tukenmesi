@@ -105,5 +105,3 @@ Kod [MIT lisansı](LICENSE) ile, çıktılar ve ek tablolar CC BY 4.0 ile payla�
 ## Atıf
 
 Şahin, M. (2026). Stok tükenmesinin gizlediği perakende talebinin günlük satış ve stok kayıtlarından tahmini. *Journal of Investigations on Engineering & Technology*, *9*(1), 52–89. https://doi.org/10.5281/zenodo.25766210
-
-Veri setini kullanırken lütfen veri sağlayıcısına da atıf yapınız.
